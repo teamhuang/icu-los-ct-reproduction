@@ -1,0 +1,15 @@
+Characteristic,"STBI (n=1,259)"
+"Age, years, median (IQR)",35.0 (24.0-56.0)
+"Female sex, n (%)",193 (15.3)
+"Admission GCS, median (IQR)",10 (7-14)
+"Pupil reactivity, n (%)","bilateral reactive 932 (74.0); one reactive/fixed/unreactive 82 (6.5), 153 (12.2), 92 (7.3)"
+"Systolic blood pressure, mmHg, median (IQR)",130.0 (115.0-140.0)
+"Admission glucose, mg/dL, median (IQR)",158 (130-197)
+"Basal cisterns compressed, n (%)",350 (27.8)
+"Basal cisterns absent, n (%)",56 (4.4)
+"Midline shift >5 mm, n (%)",184 (14.6)
+"Intraventricular hemorrhage, n (%)",176 (14.0)
+"Marshall CT score, median (IQR)",2 (2-3)
+"ICU length of stay, days, median (IQR)",8.0 (4.0-16.0)
+"ICU LOS >7 days, n (%)",667 (53.0)
+"In-hospital death, n (%)",242 (19.2)

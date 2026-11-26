@@ -1,0 +1,4 @@
+Model,AUROC,Calibration slope,Calibration intercept
+A (clinical),0.657±0.013,1.19±0.13,0.14±0.11
+B (clinical + CT score),0.690±0.010,1.26±0.14,0.22±0.12
+C (clinical + CT features),0.700±0.008,1.26±0.06,0.21±0.05

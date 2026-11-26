@@ -1,0 +1,19 @@
+﻿Candidate predictor,Category,Role in final models,Missing n,Missing %
+Age,Demographic,A/B/C,0,0.0
+Sex,Demographic,A/B/C,0,0.0
+Diagnosis category (TBI/ICH/aneurysm),Disease,A/B/C,0,0.0
+Admission GCS,Neurological,A/B/C,0,0.0
+Admission APACHE-II,Severity,A/B/C,0,0.0
+"Admission RCTC (modified, 0-6)",CT overall,B,0,0.0
+Basal cisterns status,CT structural,C,0,0.0
+Midline shift (mm),CT structural,C,0,0.0
+Intraventricular hemorrhage,CT structural,C,0,0.0
+Subarachnoid hemorrhage,CT structural,excluded from final C,0,0.0
+Epidural hematoma,CT structural,excluded from final C,0,0.0
+INR,Coagulation,not included,10,2.0
+D-dimer,Coagulation,not included,18,3.5
+White cell count,Inflammation,not included,2,0.4
+Glucose,Metabolic,not included,3,0.6
+Sodium,Metabolic,not included,3,0.6
+CRP,Inflammation,excluded (>50% missing),262,51.6
+PCT,Inflammation,excluded (>80% missing),419,82.5

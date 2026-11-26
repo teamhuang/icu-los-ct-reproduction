@@ -1,0 +1,16 @@
+# Analysis environment recorded in the manuscript
+python>=3.11
+pandas
+numpy
+scipy
+scikit-learn==1.9
+xgboost==3.2
+shap==0.51
+matplotlib
+openpyxl
+statsmodels
+# Figure conversion / QC only
+svglib
+reportlab
+pypdf
+pillow

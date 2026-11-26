@@ -1,0 +1,16 @@
+Variable,ICU stay >7 d (n=146),ICU stay ≤7 d (n=362),Overall (N=508),SMD
+Age (years),56 [46–67],54 [42–65],55 [43–66],0.093
+"Female sex, n (%)",46 (31.5),142 (39.2),188 (37.0),0.162
+"Diagnosis: intracerebral hemorrhage, n (%)",44 (30.1),92 (25.4),136 (26.8),0.106
+"Diagnosis: aneurysm, n (%)",19 (13.0),55 (15.2),74 (14.6),0.063
+Admission GCS,7 [6–12],12 [7–15],11 [6–15],0.572
+Admission APACHE-II score,12 [7–15],8 [4–12],9 [5–13],0.571
+"Admission Rotterdam CT score (adjusted +1, 1–7)",4 [3–5],3 [2–4],3 [2–4],0.574
+"Basal cisterns compressed, n (%)",72 (49.3),149 (41.2),221 (43.5),0.164
+"Basal cisterns absent, n (%)",31 (21.2),43 (11.9),74 (14.6),0.254
+Midline shift (mm),3.9 [0.0–6.7],0.0 [0.0–3.6],0.0 [0.0–5.4],0.399
+"Intraventricular hemorrhage, n (%)",63 (43.2),107 (29.6),170 (33.5),0.285
+"Subarachnoid hemorrhage, n (%)",116 (79.5),272 (75.1),388 (76.4),0.103
+"Epidural hematoma, n (%)",33 (22.6),77 (21.3),110 (21.7),0.032
+ICU length of stay (days),12 [10–15],3 [2–5],4 [3–8],1.298
+"Death in ICU, n (%)",7 (4.8),8 (2.2),15 (3.0),0.141
