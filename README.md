@@ -47,11 +47,16 @@ requires the archived SVG files, which are not distributed here.
 ```sh
 python -m pip install -r requirements.txt
 python figures/plot_figure1.py
-python figures/plot_figure3.py
+python figures/plot_figure3_compact.py   # delivered 8 x 8 cm layout
 ```
 
 The figure scripts write PDF (editable text, `pdf.fonttype=42`) and 600 dpi PNG.
-They use no simulated, smoothed or altered values.
+They use no simulated, smoothed or altered values. The delivered Figure 3 uses
+`plot_figure3_compact.py`: exactly 8 x 8 cm, 10 pt Arial, no footnote, with the
+horizontal error bars showing the unadjusted 95% CIs and the adjacent number
+showing the point estimate. Exact CI bounds and P values are in
+`results/figure3_forest_data.csv` and Table 4 of the manuscript.
+`plot_figure3.py` is the earlier full-canvas version, retained for provenance.
 
 ## Software
 
