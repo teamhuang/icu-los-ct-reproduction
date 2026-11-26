@@ -14,12 +14,12 @@ from matplotlib.lines import Line2D
 plt.rcParams.update({
     "font.family": "sans-serif",
     "font.sans-serif": ["Arial"],
-    "font.size": 8,
-    "axes.titlesize": 8,
-    "axes.labelsize": 8,
-    "xtick.labelsize": 8,
-    "ytick.labelsize": 8,
-    "legend.fontsize": 8,
+    "font.size": 10,
+    "axes.titlesize": 10,
+    "axes.labelsize": 10,
+    "xtick.labelsize": 10,
+    "ytick.labelsize": 10,
+    "legend.fontsize": 10,
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
     "figure.facecolor": "white",
@@ -27,7 +27,8 @@ plt.rcParams.update({
 })
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CSV = os.path.join(os.path.dirname(HERE), "results", "figure3_forest_data.csv")
+ROOT = os.path.dirname(os.path.dirname(HERE))  # submission_v9
+CSV = os.path.join(os.path.dirname(ROOT), "submission_v8", "aggregate_results", "figure3_forest_data.csv")
 
 rows = list(csv.DictReader(open(CSV, encoding="utf-8")))
 
@@ -44,7 +45,7 @@ def label(cohort, algo, contrast):
 
 
 ys = list(range(len(rows)))[::-1]
-fig, ax = plt.subplots(figsize=(9.0, 7.2))
+fig, ax = plt.subplots(figsize=(10.2, 8.0))
 
 for y, r in zip(ys, rows):
     est, lo, hi, p = float(r["est"]), float(r["lo"]), float(r["hi"]), float(r["p"])
@@ -54,14 +55,14 @@ for y, r in zip(ys, rows):
     ax.errorbar(est, y, xerr=[[est - lo], [hi - est]], fmt=marker, color=color,
                 markersize=5, elinewidth=1.0, capsize=3, capthick=1.0)
     txt = f"{est:+.3f} [{lo:+.3f}, {hi:+.3f}]  P={p:.3f}"
-    ax.text(0.153, y, txt, va="center", ha="left", fontsize=8)
+    ax.text(0.153, y, txt, va="center", ha="left", fontsize=10)
 
 ax.axvline(0, color="#999999", lw=0.8, zorder=0)
 ax.set_yticks(ys)
 ax.set_yticklabels([label(r["cohort"], r["algorithm"], r["contrast"]) for r in rows])
 ax.set_xlabel("Difference in AUROC")
-ax.set_xlim(-0.032, 0.265)
-ax.set_xticks([-0.025, 0, 0.025, 0.050, 0.075, 0.100, 0.125, 0.150])
+ax.set_xlim(-0.032, 0.290)
+ax.set_xticks([0, 0.050, 0.100, 0.150])
 ax.grid(axis="x", color="#EEEEEE", lw=0.5, zorder=0)
 ax.spines["top"].set_visible(False)
 ax.spines["right"].set_visible(False)
@@ -75,8 +76,8 @@ fig.legend(handles=handles, loc="lower left", bbox_to_anchor=(0.34, 0.045),
 fig.text(0.10, 0.012,
          "Unadjusted conditional bootstrap CIs and P values (5,000 resamples). "
          "No attenuation contrast meets Bonferroni P < 0.0125.",
-         fontsize=8, ha="left")
-fig.subplots_adjust(left=0.34, right=0.78, top=0.97, bottom=0.17)
+         fontsize=10, ha="left")
+fig.subplots_adjust(left=0.37, right=0.80, top=0.97, bottom=0.19)
 
 out_pdf = os.path.join(ROOT, "figures", "combined", "Figure_3.pdf")
 out_png = os.path.join(ROOT, "figures", "combined", "Figure_3.png")

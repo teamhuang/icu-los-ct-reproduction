@@ -19,7 +19,7 @@ plt.rcParams.update({
     "font.size": 9, "pdf.fonttype": 42, "ps.fonttype": 42,
     "figure.facecolor": "white",
 })
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 fig, ax = plt.subplots(figsize=(6.0, 7.2))
 ax.set_xlim(0, 12); ax.set_ylim(0, 15); ax.axis("off")
